@@ -19,7 +19,22 @@ Designed with a clean glassmorphism UI, smooth animations, and interactive curso
 
 ---
 
-## 🛠 Tech Stack
+## � Screenshots
+
+### About Section
+![About](https://github.com/blackrexdl/Project-img-s/blob/main/porfolio%20react/Abt.png)
+### Resume Section
+![Resume](https://github.com/blackrexdl/Project-img-s/blob/main/porfolio%20react/Resume.png)
+
+### Portfolio Section
+![Portfolio](https://github.com/blackrexdl/Project-img-s/blob/main/porfolio%20react/Porfoilio.png)
+
+### Contact Section
+![Contact](https://github.com/blackrexdl/Project-img-s/blob/main/porfolio%20react/contact.png)
+
+---
+
+## � Tech Stack
 
 - **React.js**
 - **JavaScript (ES6+)**
