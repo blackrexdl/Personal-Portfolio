@@ -49,7 +49,7 @@ const Header = ({ activeTab, setActiveTab }) => {
 
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [activeTab]);
+  }, [activeTab, setActiveTab]);
 
   return (
     <div className="header">
