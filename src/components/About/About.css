@@ -45,7 +45,10 @@
   object-fit: cover;
   flex-shrink: 0;
 }
-
+.insta-link {
+  color: #ffd966;
+  text-decoration: none;
+}
 /* Tablet */
 @media (max-width: 1024px) {
   .about-wrapper {

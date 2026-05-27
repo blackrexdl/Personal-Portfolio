@@ -17,7 +17,7 @@ const About = () => {
         creating engaging content, especially short-form videos for Instagram
         Reels, with a particular emphasis on automotive-themed content.
         <br />
-        <strong>Instagram:</strong> @codecraftstudio.labs
+        <strong>Instagram:</strong><a className="insta-link" href="https://www.instagram.com/codecraftstudio.labs?igsh=YW0zd29veWx3YXVn&utm_source=qr" target="_blank" rel="noopener noreferrer">@codecraftstudio.labs</a>
       </p>
     </section>
   );
