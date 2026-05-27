@@ -25,7 +25,9 @@ const Navbar = () => {
 
           <div>
             <small>Instagram</small>
-            <p>@codcraftstudio.labs</p>
+            <a href="https://www.instagram.com/codecraftstudio.labs?igsh=YW0zd29veWx3YXVn&utm_source=qr" target="_blank" rel="noopener noreferrer">
+              <p>@codcraftstudio.labs</p>
+            </a>
           </div>
         </div>
 
