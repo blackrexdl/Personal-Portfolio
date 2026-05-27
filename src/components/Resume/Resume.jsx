@@ -18,14 +18,14 @@ const Resume = () => {
           <div className="timeline">
             <div className="timeline-item">
               <span>2023 – Present</span>
-              <h4>B.Tech in Computer Science</h4>
-              <p>CGC Landran, Punjab</p>
+              <h4>Bachelor of Computer Science</h4>
+              <p>Focused on Software Engineering, Web Technologies & Problem Solving.</p>
             </div>
 
             <div className="timeline-item">
-              <span>2021 – 2023</span>
-              <h4>Senior Secondary (12th)</h4>
-              <p>CBSE Board</p>
+              <span>Continuous Learning</span>
+              <h4>Self-Guided Technical Development</h4>
+              <p>Actively exploring Full Stack Development, Swift iOS, AI/ML, and UI Engineering.</p>
             </div>
           </div>
         </div>
@@ -38,15 +38,15 @@ const Resume = () => {
 
           <div className="timeline">
             <div className="timeline-item">
-              <span>2024</span>
-              <h4>Frontend Developer</h4>
-              <p>Built multiple UI-focused web projects using React.</p>
+              <span>2025 – Present</span>
+              <h4>Full Stack Web Developer</h4>
+              <p>Designing scalable, responsive, and visually engaging web experiences using modern technologies.</p>
             </div>
 
             <div className="timeline-item">
-              <span>2023</span>
-              <h4>Project-Based Learning</h4>
-              <p>Worked on real-world academic and personal projects.</p>
+              <span>Project-Based Experience</span>
+              <h4>Independent Software Projects</h4>
+              <p>Built real-world web applications, UI systems, and interactive digital products focused on performance and usability.</p>
             </div>
           </div>
         </div>
@@ -57,23 +57,37 @@ const Resume = () => {
         <h3>Skills</h3>
 
         <div className="skill">
-          <span>HTML / CSS</span>
+          <span>React.js / Frontend Engineering</span>
           <div className="bar">
             <div style={{ width: "90%" }}></div>
           </div>
         </div>
 
         <div className="skill">
-          <span>JavaScript / React</span>
+          <span>Node.js / Express.js</span>
           <div className="bar">
             <div style={{ width: "85%" }}></div>
           </div>
         </div>
 
         <div className="skill">
-          <span>Python</span>
+          <span>TailwindCSS / UI Development</span>
           <div className="bar">
-            <div style={{ width: "80%" }}></div>
+            <div style={{ width: "92%" }}></div>
+          </div>
+        </div>
+
+        <div className="skill">
+          <span>Swift iOS Development</span>
+          <div className="bar">
+            <div style={{ width: "72%" }}></div>
+          </div>
+        </div>
+
+        <div className="skill">
+          <span>AI / Machine Learning Fundamentals</span>
+          <div className="bar">
+            <div style={{ width: "68%" }}></div>
           </div>
         </div>
       </div>
