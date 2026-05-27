@@ -10,7 +10,7 @@ const Sidebar = () => {
           alt="Profile"
           className="avatar"
         />
-        <h2 className="name">Shubham Sharma</h2>
+        <h2 className="name">CodeCraftStudio.Labs</h2>
         <p className="role">Full Stack Developer</p>
       </div>
 
@@ -25,7 +25,7 @@ const Sidebar = () => {
 
         <div className="info-item">
           <span className="label">PHONE</span>
-          <span className="value">+91 7889000521</span>
+          <span className="value">+91 </span>
         </div>
 
         <div className="info-item">
@@ -35,7 +35,7 @@ const Sidebar = () => {
 
         <div className="info-item">
           <span className="label">LOCATION</span>
-          <span className="value">Barnala, India</span>
+          <span className="value"></span>
         </div>
       </div>
     </aside>
