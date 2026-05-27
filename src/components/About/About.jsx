@@ -8,9 +8,7 @@ const About = () => {
       </h2>
 
       <p className="about-text">
-        I have a strong background in web development, working with HTML, CSS,
-        TailwindCSS, ReactJS, and NodeJS. Recently, I completed a fully functional
-        website within 20 days, demonstrating efficiency and high-quality results.
+       I have a strong background in web and mobile application development, with hands-on experience in HTML, CSS, TailwindCSS, React.js, Next.js, Node.js, Swift (iOS), and MongoDB. I have worked on multiple real-world and academic projects, including full-stack web applications and iOS apps, demonstrating strong problem-solving, adaptability, and the ability to deliver quality solutions within deadlines.
       </p>
 
       <p className="about-text">
@@ -19,7 +17,7 @@ const About = () => {
         creating engaging content, especially short-form videos for Instagram
         Reels, with a particular emphasis on automotive-themed content.
         <br />
-        <strong>Instagram:</strong> @caption_driller
+        <strong>Instagram:</strong> @codecraftstudio.labs
       </p>
     </section>
   );
