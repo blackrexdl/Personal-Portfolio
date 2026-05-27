@@ -3,7 +3,9 @@ import {
   FaPaintBrush,
   FaCode,
   FaMobileAlt,
-  FaVideo
+  FaVideo,
+  FaBrain,
+  FaReact
 } from "react-icons/fa";
 
 const Services = () => {
@@ -18,8 +20,7 @@ const Services = () => {
           <FaPaintBrush className="service-icon" />
           <h3>Web Design</h3>
           <p>
-            I design visually appealing websites that are both functional and
-            user-friendly.
+            I craft aesthetic, responsive, and intuitive web interfaces with seamless functionality.
           </p>
         </div>
 
@@ -45,6 +46,21 @@ const Services = () => {
           <h3>Video Editing</h3>
           <p>
             Creating high-quality reels and posting engaging content on Instagram.
+          </p>
+        </div>
+        <div className="service-card">
+          <FaBrain className="service-icon" />
+          <h3>AI / MACHINE
+          LEARNING</h3>
+          <p>
+           Exploring AI & Machine Learning to build intelligent, data-driven, and predictive solutions.
+          </p>
+        </div>
+        <div className="service-card">
+          <FaReact className="service-icon" />
+          <h3>UI / UX</h3>
+          <p>
+           Designing intuitive UI/UX experiences with modern aesthetics and seamless usability.
           </p>
         </div>
       </div>
