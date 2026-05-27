@@ -1,5 +1,5 @@
 import "./Testimonials.css";
-
+import avatar from "../../assets/avatar.png"; // add your image here
 const Testimonials = () => {
   return (
     <section className="testimonials-section">
@@ -10,7 +10,7 @@ const Testimonials = () => {
       <div className="testimonial-wrapper">
         <div className="testimonial-card">
           <img
-            src="https://i.pravatar.cc/100?img=12"
+            src={avatar}
             alt="client"
             className="testimonial-img"
           />
@@ -24,7 +24,7 @@ const Testimonials = () => {
 
         <div className="testimonial-card">
           <img
-            src="https://i.pravatar.cc/100?img=32"
+            src={avatar}
             alt="client"
             className="testimonial-img"
           />
