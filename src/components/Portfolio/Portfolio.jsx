@@ -2,23 +2,23 @@ import "./Portfolio.css";
 
 const projects = [
   {
-    title: "Movie Recommendation System",
-    tech: "Python · Streamlit · ML",
+    title: "Moodpspace - EBCF",
+    tech: "AI · ML · NLP",
     image: "/projects/movie.png",
   },
   {
-    title: "Library Management System",
-    tech: "HTML · CSS · JavaScript",
+    title: "Elevate Carriers Solution",
+    tech: "React · Next.js · Node.js",
     image: "/projects/library.png",
   },
   {
-    title: "Event Management Website",
-    tech: "HTML · CSS · JavaScript",
+    title: "Work Memory",
+    tech: "Swift · Objective-C · iOS",
     image: "/projects/event.png",
   },
   {
-    title: "Flash Card Quiz App",
-    tech: "Python · Tkinter",
+    title: "Ui / UX Design Banner ",
+    tech: "Linearity-Curve(Editor)  · Macos",
     image: "/projects/flash.png",
   },
 ];
