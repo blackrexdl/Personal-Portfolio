@@ -1,5 +1,5 @@
 import "./Contact.css";
-import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt } from "react-icons/fa";
+import { FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaCode } from "react-icons/fa";
 
 const Contact = () => {
   return (
@@ -12,29 +12,35 @@ const Contact = () => {
       <div className="contact-cards">
         <div className="contact-card">
           <FaEnvelope />
-          <h4>Email</h4>
-          <a href="mailto:shuvam2065@gmail.com">shuvam2065@gmail.com</a>
+          <h4>Professional Inquiries</h4>
+          <p>Available for collaborations, freelance work, and technical discussions.</p>
         </div>
 
         <div className="contact-card">
           <FaPhoneAlt />
-          <h4>Phone</h4>
-          <a href="tel:+917889000521">+91 7889000521</a>
+          <h4>Response Time</h4>
+          <p>Typically responds within 24–48 hours.</p>
         </div>
 
         <div className="contact-card">
           <FaMapMarkerAlt />
-          <h4>Location</h4>
-          <p>Barnala, India</p>
+          <h4>Work Preference</h4>
+          <p>Open to remote collaborations and digital projects worldwide.</p>
+        </div>
+
+        <div className="contact-card">
+          <FaCode />
+          <h4>Technical Stack</h4>
+          <p>Specialized in React.js, Node.js, TailwindCSS, Swift iOS & Modern Web Engineering.</p>
         </div>
       </div>
 
       {/* FORM */}
       <form className="contact-form">
-        <input type="text" placeholder="Your Name" />
-        <input type="email" placeholder="Your Email" />
-        <textarea placeholder="Your Message"></textarea>
-        <button type="submit">Send Message</button>
+        <input type="text" placeholder="Enter Your Name" />
+        <input type="email" placeholder="Enter Your Email Address" />
+        <textarea placeholder="Share Your Project Idea or Message"></textarea>
+        <button type="submit">Start a Conversation</button>
       </form>
     </section>
   );
