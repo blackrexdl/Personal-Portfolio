@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import "./Header.css";
 
 const Header = ({ activeTab, setActiveTab }) => {
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   const tabs = ["About", "Resume", "Portfolio", "Contact"];
   const tabWidth = 110;
   const tabsRef = useRef(null);
@@ -49,7 +50,7 @@ const Header = ({ activeTab, setActiveTab }) => {
 
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [activeTab, setActiveTab]);
+  }, [activeTab, setActiveTab, tabs]);
 
   return (
     <div className="header">
