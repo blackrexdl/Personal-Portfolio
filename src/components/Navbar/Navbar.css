@@ -67,7 +67,11 @@
   font-size: 12px;
   color: #ddd;
 }
-
+.insta-link p {
+  font-size: 12px;
+  color: #ffd966;
+  margin-top: 4px;
+}
 /* Tablet */
 @media (max-width: 1024px) {
   .sidebar-container {

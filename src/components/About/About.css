@@ -47,7 +47,11 @@
 }
 .insta-link {
   color: #ffd966;
-  text-decoration: none;
+  text-decoration:none;
+}
+.insta-link:hover {
+  text-decoration:none;
+  color: #ffd966;
 }
 /* Tablet */
 @media (max-width: 1024px) {
