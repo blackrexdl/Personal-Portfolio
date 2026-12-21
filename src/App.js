@@ -11,7 +11,6 @@ import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
 import Portfolio from "./components/Portfolio/Portfolio";
 import Resume from "./components/Resume/Resume";
-import InstagramVisitPopup from "./components/InstagramVisitPopup/InstagramVisitPopup";
 
 function App() {
   useMagnetic();
@@ -31,7 +30,6 @@ function App() {
       </aside>
 
       <main className="content">
-        <InstagramVisitPopup url="https://codcraftstudio.labs" />
         <Header activeTab={activeTab} setActiveTab={setActiveTab} />
 
         {activeTab === "About" && (
