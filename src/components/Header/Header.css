@@ -8,6 +8,7 @@
   position: relative;
   display: flex;
   gap: 0;
+  width: min(440px, 100%);
   background: rgba(255, 255, 255, 0.06);
   padding: 6px;
   border-radius: 40px;
@@ -20,7 +21,7 @@
   position: absolute;
   top: 6px;
   left: 6px;
-  width: 110px;
+  width: calc((100% - 12px) / 4);
   height: calc(100% - 12px);
   background: rgba(255, 255, 255, 0.18);
   backdrop-filter: blur(20px);
@@ -41,7 +42,8 @@
 }
 .nav-tabs li {
   list-style: none;
-  width: 110px;
+  flex: 1 1 0;
+  min-width: 0;
   text-align: center;
   font-size: 13px;
   color: #ccc;
@@ -103,4 +105,26 @@ section {
 /* Keyboard focus polish */
 .nav-tabs li:focus {
   outline: none;
+}
+
+@media (max-width: 768px) {
+  .header {
+    justify-content: center;
+    margin-bottom: 24px;
+  }
+
+  .nav-tabs {
+    width: 100%;
+  }
+
+  .nav-tabs li {
+    font-size: 12px;
+    padding: 9px 2px;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-tabs li {
+    font-size: 11px;
+  }
 }

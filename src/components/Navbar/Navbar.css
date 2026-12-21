@@ -66,6 +66,7 @@
 .info-item p {
   font-size: 12px;
   color: #ddd;
+  overflow-wrap: anywhere;
 }
 .insta-link p {
   font-size: 12px;
@@ -87,6 +88,7 @@
     flex-wrap: wrap;
     justify-content: center;
     padding: 16px;
+    gap: 16px;
   }
 
   .profile-card {
@@ -114,8 +116,23 @@
 
 /* Small Mobile */
 @media (max-width: 480px) {
+  .profile-card h2 {
+    font-size: 15px;
+  }
+
+  .role {
+    max-width: 100%;
+  }
+
   .info-item {
-    width: 100%;
+    width: calc(50% - 7px);
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0 4px;
+  }
+
+  .info-item p {
+    font-size: 11px;
   }
 }
 

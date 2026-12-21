@@ -4,7 +4,6 @@ import "./Header.css";
 const Header = ({ activeTab, setActiveTab }) => {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const tabs = ["About", "Resume", "Portfolio", "Contact"];
-  const tabWidth = 110;
   const tabsRef = useRef(null);
 
   const [isScrolling, setIsScrolling] = useState(false);
@@ -27,6 +26,7 @@ const Header = ({ activeTab, setActiveTab }) => {
 
     const rect = tabsRef.current.getBoundingClientRect();
     const x = e.clientX - rect.left;
+    const tabWidth = (rect.width - 12) / tabs.length;
 
     const index = Math.round(x / tabWidth); // magnetic snap
     const safeIndex = Math.max(0, Math.min(tabs.length - 1, index));
@@ -62,7 +62,7 @@ const Header = ({ activeTab, setActiveTab }) => {
           draggable={!isScrolling}
           onDragEnd={handleDragEnd}
           style={{
-            transform: `translateX(${tabs.indexOf(activeTab) * tabWidth}px)`
+            transform: `translateX(${tabs.indexOf(activeTab) * 100}%)`
           }}
         />
 

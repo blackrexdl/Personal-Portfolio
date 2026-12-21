@@ -28,6 +28,13 @@ body {
   padding: 24px 12px;
 }
 
+#root {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+
 section {
   background: transparent;
 }
