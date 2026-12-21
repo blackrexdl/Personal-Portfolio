@@ -17,6 +17,12 @@
   padding: 18px;
   text-align: center;
   border: 1px solid rgba(255, 255, 255, 0.06);
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-card[href]:hover {
+  border-color: rgba(255, 217, 102, 0.35);
 }
 
 .contact-card svg {

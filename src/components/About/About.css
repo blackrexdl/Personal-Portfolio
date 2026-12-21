@@ -45,12 +45,21 @@
   object-fit: cover;
   flex-shrink: 0;
 }
-.insta-link {
-  color: #ffd966;
-  text-decoration:none;
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 18px;
 }
-.insta-link:hover {
-  text-decoration:none;
+
+.profile-links a {
+  color: #ffd966;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.profile-links a:hover {
+  text-decoration: underline;
   color: #ffd966;
 }
 /* Tablet */

@@ -19,6 +19,8 @@
   transition: 0.35s ease;
   cursor: pointer;
   position: relative;
+  color: inherit;
+  text-decoration: none;
 }
 
 .portfolio-card::before {

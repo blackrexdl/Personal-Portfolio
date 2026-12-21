@@ -8,17 +8,23 @@ const About = () => {
       </h2>
 
       <p className="about-text">
-       I have a strong background in web and mobile application development, with hands-on experience in HTML, CSS, TailwindCSS, React.js, Next.js, Node.js, Swift (iOS), and MongoDB. I have worked on multiple real-world and academic projects, including full-stack web applications and iOS apps, demonstrating strong problem-solving, adaptability, and the ability to deliver quality solutions within deadlines.
+        I’m Shubham Sharma, a Computer Science Engineering student with practical
+        experience building responsive web interfaces in React.js and TypeScript.
+        I work with reusable components, client-side routing, and REST API
+        integration, and I’m continuing to grow as a full-stack developer.
       </p>
 
       <p className="about-text">
-        I also have a basic understanding of Firebase for backend integration.
-        With four years of personal experience in video editing, I focus on
-        creating engaging content, especially short-form videos for Instagram
-        Reels, with a particular emphasis on automotive-themed content.
-        <br />
-        <strong>Instagram:</strong><a className="insta-link" href="https://www.instagram.com/codecraftstudio.labs?igsh=YW0zd29veWx3YXVn&utm_source=qr" target="_blank" rel="noopener noreferrer">@codecraftstudio.labs</a>
+        My project work includes Node.js, Express.js, MongoDB, Tailwind CSS,
+        Firebase, and SQL fundamentals. I enjoy turning requirements into clear,
+        maintainable interfaces and reliable integrations.
       </p>
+
+      <div className="profile-links" aria-label="Professional links">
+        <a href="https://www.linkedin.com/in/shubux78" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/blackrexd" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://personal-portfolio-vert-zeta-58.vercel.app" target="_blank" rel="noopener noreferrer">Live portfolio</a>
+      </div>
     </section>
   );
 };

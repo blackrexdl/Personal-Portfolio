@@ -1,26 +1,9 @@
 import "./Portfolio.css";
 
 const projects = [
-  {
-    title: "Moodpspace - EBCF",
-    tech: "AI · ML · NLP",
-    image: "/projects/movie.png",
-  },
-  {
-    title: "Elevate Carriers Solution",
-    tech: "React · Next.js · Node.js",
-    image: "/projects/library.png",
-  },
-  {
-    title: "Work Memory",
-    tech: "Swift · Objective-C · iOS",
-    image: "/projects/event.png",
-  },
-  {
-    title: "Ui / UX Design Banner ",
-    tech: "Linearity-Curve(Editor)  · Macos",
-    image: "/projects/flash.png",
-  },
+  { title: "Dispatch UI", tech: "React.js · TypeScript · Vite · Tailwind CSS · React Router", image: "/projects/movie.png", url: "https://github.com/blackrexd/Dispach-Ui" },
+  { title: "Personal Portfolio", tech: "React.js · JavaScript · HTML · CSS", image: "/projects/library.png", url: "https://github.com/blackrexd/Personal-Portfolio" },
+  { title: "Mood Space", tech: "Python · NLP · Machine Learning", image: "/projects/event.png", url: "https://github.com/blackrexd/moodspace" },
 ];
 
 const Portfolio = () => {
@@ -31,8 +14,8 @@ const Portfolio = () => {
       </h2>
 
       <div className="portfolio-grid">
-        {projects.map((p, i) => (
-          <div className="portfolio-card" key={i}>
+        {projects.map((p) => (
+          <a className="portfolio-card" key={p.title} href={p.url} target="_blank" rel="noopener noreferrer">
             <div className="portfolio-image">
               <img src={p.image} alt={p.title} />
             </div>
@@ -41,7 +24,7 @@ const Portfolio = () => {
               <h3>{p.title}</h3>
               <p>{p.tech}</p>
             </div>
-          </div>
+          </a>
         ))}
       </div>
     </section>

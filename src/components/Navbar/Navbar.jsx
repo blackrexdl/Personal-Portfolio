@@ -1,70 +1,24 @@
 import "./Navbar.css";
-import avatar from "../../assets/avatar.png"; // add your image here
-import {
-  FaBirthdayCake,
-  FaLaptopCode,
-  FaUserGraduate,
-  FaTools,
-} from "react-icons/fa";
-import { RiInstagramFill } from "react-icons/ri";
+import avatar from "../../assets/avatar.png";
+import { FaEnvelope, FaGithub, FaLaptopCode, FaLinkedin, FaMapMarkerAlt, FaTools, FaUserGraduate } from "react-icons/fa";
 
-const Navbar = () => {
-  return (
-    <div className="sidebar-container">
-      {/* Profile */}
-      <div className="profile-card">
-        <img src={avatar} alt="profile" className="avatar" />
-        <h2>Code Craft Studio Labs</h2>
-        <span className="role">Full Stack Software Engineer & UI Architect</span>
-      </div>
-
-      {/* Info */}
-      <div className="info-list">
-        <div className="info-item">
-          <RiInstagramFill size ={19} />
-
-          <div>
-            <small>Instagram</small>
-            <a className="insta-link" href="https://www.instagram.com/codecraftstudio.labs?igsh=YW0zd29veWx3YXVn&utm_source=qr" target="_blank" rel="noopener noreferrer">
-              <p>@codcraftstudio.labs</p>
-            </a>
-          </div>
-        </div>
-
-        <div className="info-item">
-          <FaBirthdayCake size ={17}/>
-          <div>
-            <small>Birthday</small>
-            <p>7 May, 2004</p>
-          </div>
-        </div>
-
-        <div className="info-item">
-          <FaUserGraduate size ={20}/>
-          <div>
-            <small>Computer Science Scholar & Developer</small>
-            <p>Engineering Modern, Scalable Digital Experiences</p>
-          </div>
-        </div>
-
-        <div className="info-item">
-          <FaTools size={29} />
-          <div>
-            <small>Technical Expertise</small>
-            <p>C++, React.js, Node.js, Express.js, TailwindCSS & MERN Development</p>
-          </div>
-        </div>
-
-        <div className="info-item">
-          <FaLaptopCode size={25} />
-          <div>
-            <small>Specialization</small>
-            <p>Data Structures & Algorithms, Swift iOS Development</p>
-          </div>
-        </div>
-      </div>
+const Navbar = () => (
+  <div className="sidebar-container">
+    <div className="profile-card">
+      <img src={avatar} alt="Shubham Sharma" className="avatar" />
+      <h2>Shubham Sharma</h2>
+      <span className="role">Computer Science Engineering Student</span>
     </div>
-  );
-};
+    <div className="info-list">
+      <div className="info-item"><FaEnvelope size={18} /><div><small>Email</small><a className="insta-link" href="mailto:shuvam2065@gmail.com"><p>shuvam2065@gmail.com</p></a></div></div>
+      <div className="info-item"><FaMapMarkerAlt size={18} /><div><small>Location</small><p>Ludhiana, Punjab, India</p></div></div>
+      <div className="info-item"><FaLinkedin size={20} /><div><small>LinkedIn</small><a className="insta-link" href="https://www.linkedin.com/in/shubux78" target="_blank" rel="noopener noreferrer"><p>linkedin.com/in/shubux78</p></a></div></div>
+      <div className="info-item"><FaGithub size={20} /><div><small>GitHub</small><a className="insta-link" href="https://github.com/blackrexd" target="_blank" rel="noopener noreferrer"><p>github.com/blackrexd</p></a></div></div>
+      <div className="info-item"><FaUserGraduate size={20} /><div><small>Education</small><p>B.Tech, Computer Science Engineering</p></div></div>
+      <div className="info-item"><FaTools size={24} /><div><small>Technical Skills</small><p>React.js, TypeScript, Node.js, Express.js & MongoDB</p></div></div>
+      <div className="info-item"><FaLaptopCode size={23} /><div><small>Core Focus</small><p>Responsive UI, REST APIs, reusable components & debugging</p></div></div>
+    </div>
+  </div>
+);
 
 export default Navbar;
