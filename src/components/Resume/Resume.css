@@ -52,6 +52,15 @@
   border: 1px solid rgba(255, 255, 255, 0.06);
 }
 
+.education-block,
+.experience-block {
+  grid-column: 1 / -1;
+}
+
+.education-block {
+  padding: 26px 30px;
+}
+
 /* Head */
 .resume-block h3 {
   display: flex;
@@ -94,6 +103,58 @@
   margin-top: 7px;
   color: #ffd966;
   font-size: 12px;
+}
+
+.education-timeline {
+  position: relative;
+  gap: 0;
+}
+
+.education-timeline::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 148px;
+  width: 1px;
+  background: rgba(255, 217, 102, 0.28);
+}
+
+.education-timeline .timeline-item {
+  display: grid;
+  grid-template-columns: 126px minmax(0, 1fr);
+  gap: 42px;
+  position: relative;
+  padding: 0 0 24px;
+}
+
+.education-timeline .timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.education-timeline .timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 142px;
+  width: 13px;
+  height: 13px;
+  border: 3px solid #1c1c1c;
+  border-radius: 50%;
+  background: #ffd966;
+  box-shadow: 0 0 0 1px rgba(255, 217, 102, 0.55);
+}
+
+.education-timeline .timeline-item > span {
+  color: #ffd966;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.education-timeline .timeline-item h4 {
+  margin-top: 0;
+  font-size: 15px;
 }
 
 /* SKILLS */
@@ -153,6 +214,28 @@
   .resume-block {
     padding: 18px;
     border-radius: 18px;
+  }
+
+  .education-block {
+    padding: 20px 18px;
+  }
+
+  .education-timeline::before {
+    left: 6px;
+  }
+
+  .education-timeline .timeline-item {
+    display: block;
+    padding: 0 0 22px 28px;
+  }
+
+  .education-timeline .timeline-item::before {
+    left: 0;
+  }
+
+  .education-timeline .timeline-item > span {
+    display: block;
+    margin-bottom: 5px;
   }
 }
 

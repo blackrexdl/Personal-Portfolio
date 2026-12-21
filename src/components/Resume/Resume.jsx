@@ -13,16 +13,16 @@ const Resume = () => (
       </a>
     </div>
     <div className="resume-grid">
-      <div className="resume-block">
+      <div className="resume-block education-block">
         <h3><FaGraduationCap /> Education</h3>
-        <div className="timeline">
-          <div className="timeline-item"><span>2024 – 2027 · Pursuing</span><h4>B.Tech, Computer Science Engineering</h4><p>Chandigarh Group of Colleges, Landran</p><strong>CGPA: 7.5 / 10</strong></div>
-          <div className="timeline-item"><span>2022 – 2024</span><h4>Diploma, Computer Science</h4><p>Guru Nanak Dev Polytechnic College, Ludhiana</p><strong>Score: 80.5%</strong></div>
-          <div className="timeline-item"><span>2021 – 2022</span><h4>Intermediate (PSEB)</h4><p>Government Senior Secondary School, Barnala</p><strong>Score: 90.2%</strong></div>
-          <div className="timeline-item"><span>2019 – 2020</span><h4>High School / Matriculation</h4><p>Jai Happy Model High School, Barnala</p><strong>Score: 100%</strong></div>
+        <div className="timeline education-timeline">
+          <div className="timeline-item"><span>2024 – 2027<br />Pursuing</span><div><h4>B.Tech, Computer Science Engineering</h4><p>Chandigarh Group of Colleges, Landran</p><strong>CGPA: 7.5 / 10</strong></div></div>
+          <div className="timeline-item"><span>2022 – 2024</span><div><h4>Diploma, Computer Science</h4><p>Guru Nanak Dev Polytechnic College, Ludhiana</p><strong>Score: 80.5%</strong></div></div>
+          <div className="timeline-item"><span>2021 – 2022</span><div><h4>Intermediate (PSEB)</h4><p>Government Senior Secondary School, Barnala</p><strong>Score: 90.2%</strong></div></div>
+          <div className="timeline-item"><span>2019 – 2020</span><div><h4>High School / Matriculation</h4><p>Jai Happy Model High School, Barnala</p><strong>Score: 100%</strong></div></div>
         </div>
       </div>
-      <div className="resume-block">
+      <div className="resume-block experience-block">
         <h3><FaBriefcase /> Experience & Training</h3>
         <div className="timeline">
           <div className="timeline-item"><span>June – July 2025</span><h4>Backend Integration Intern / Trainee · ThinkNEXT Pvt. Ltd.</h4><p>Completed six weeks of backend integration and MongoDB training, practicing UI-to-backend data flows, reusable components, hooks, and MERN architecture.</p></div>
