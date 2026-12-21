@@ -8,10 +8,12 @@ const About = () => {
       </h2>
 
       <p className="about-text">
-        I’m Shubham Sharma, a Computer Science Engineering student with practical
-        experience building responsive web interfaces in React.js and TypeScript.
-        I work with reusable components, client-side routing, and REST API
-        integration, and I’m continuing to grow as a full-stack developer.
+        Computer Science Engineering undergraduate (B.Tech '27) specializing in
+        full-stack web architecture with React.js, TypeScript, Node.js, and
+        Express.js. Proven ability to design modular component systems, build
+        RESTful APIs, and integrate relational (MySQL/SQL) and NoSQL (MongoDB)
+        databases. Experienced in translating product requirements into
+        type-safe, responsive interfaces and Python-based NLP workflows.
       </p>
 
       <p className="about-text">
@@ -21,9 +23,27 @@ const About = () => {
       </p>
 
       <div className="profile-links" aria-label="Professional links">
-        <a href="https://www.linkedin.com/in/shubux78" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/blackrexd" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://personal-portfolio-vert-zeta-58.vercel.app" target="_blank" rel="noopener noreferrer">Live portfolio</a>
+        <a
+          href="https://www.linkedin.com/in/shubux78"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="https://github.com/blackrexd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://personal-portfolio-vert-zeta-58.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Live portfolio
+        </a>
       </div>
     </section>
   );
