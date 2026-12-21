@@ -1,17 +1,25 @@
 import "./Resume.css";
-import { FaBriefcase, FaGraduationCap } from "react-icons/fa";
+import { FaBriefcase, FaDownload, FaGraduationCap } from "react-icons/fa";
 
 const Resume = () => (
   <section className="resume-section">
-    <h2 className="section-title">Resume <span className="underline"></span></h2>
+    <div className="resume-heading">
+      <div>
+        <h2 className="section-title">Resume <span className="underline"></span></h2>
+        <p className="resume-location">Ludhiana, Punjab, India</p>
+      </div>
+      <a className="resume-download" href="/Shubham-Sharma-Resume.pdf" download="Shubham-Sharma-Resume.pdf" aria-label="Download Shubham Sharma's resume">
+        <FaDownload aria-hidden="true" /> Download Resume
+      </a>
+    </div>
     <div className="resume-grid">
       <div className="resume-block">
         <h3><FaGraduationCap /> Education</h3>
         <div className="timeline">
-          <div className="timeline-item"><span>2024 – 2027</span><h4>B.Tech, Computer Science Engineering</h4><p>Chandigarh Group of Colleges, Landran · CGPA: 7.5</p></div>
-          <div className="timeline-item"><span>2022 – 2024</span><h4>Diploma, Computer Science</h4><p>Guru Nanak Dev Polytechnic College, Ludhiana · 80.5%</p></div>
-          <div className="timeline-item"><span>2021 – 2022</span><h4>Intermediate (PSEB)</h4><p>Government Senior Secondary School, Barnala · 90.2%</p></div>
-          <div className="timeline-item"><span>2019 – 2020</span><h4>Matriculation</h4><p>Jai Happy Model High School, Barnala · 100%</p></div>
+          <div className="timeline-item"><span>2024 – 2027 · Pursuing</span><h4>B.Tech, Computer Science Engineering</h4><p>Chandigarh Group of Colleges, Landran</p><strong>CGPA: 7.5 / 10</strong></div>
+          <div className="timeline-item"><span>2022 – 2024</span><h4>Diploma, Computer Science</h4><p>Guru Nanak Dev Polytechnic College, Ludhiana</p><strong>Score: 80.5%</strong></div>
+          <div className="timeline-item"><span>2021 – 2022</span><h4>Intermediate (PSEB)</h4><p>Government Senior Secondary School, Barnala</p><strong>Score: 90.2%</strong></div>
+          <div className="timeline-item"><span>2019 – 2020</span><h4>High School / Matriculation</h4><p>Jai Happy Model High School, Barnala</p><strong>Score: 100%</strong></div>
         </div>
       </div>
       <div className="resume-block">

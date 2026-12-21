@@ -2,6 +2,40 @@
   margin-bottom: 36px;
 }
 
+.resume-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.resume-location {
+  margin: -10px 0 22px;
+  color: #aaa;
+  font-size: 13px;
+}
+
+.resume-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding: 11px 14px;
+  border: 1px solid rgba(255, 217, 102, 0.38);
+  border-radius: 12px;
+  background: rgba(255, 217, 102, 0.1);
+  color: #ffd966;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.resume-download:hover {
+  background: #ffd966;
+  color: #171717;
+}
+
 /* GRID */
 .resume-grid {
   display: grid;
@@ -55,6 +89,13 @@
   line-height: 1.6;
 }
 
+.timeline-item strong {
+  display: block;
+  margin-top: 7px;
+  color: #ffd966;
+  font-size: 12px;
+}
+
 /* SKILLS */
 .skills-section h3 {
   font-size: 15px;
@@ -97,6 +138,14 @@
 
 /* Mobile */
 @media (max-width: 768px) {
+  .resume-heading {
+    flex-direction: column;
+  }
+
+  .resume-download {
+    margin: -10px 0 22px;
+  }
+
   .resume-grid {
     grid-template-columns: 1fr;
   }
