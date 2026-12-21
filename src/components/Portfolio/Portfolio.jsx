@@ -5,7 +5,7 @@ const projects = [
     title: "Dispatch UI",
     tech: "React.js · TypeScript · Vite · Tailwind CSS · React Router",
     image: "/projects/movie.png",
-    url: "elevatecarriersolutions.com",
+    url: "https://elevatecarriersolutions.com",
   },
   {
     title: "Personal Portfolio",
